@@ -114,3 +114,5 @@ def start():
         screen.ontimer(start, 20) # 재귀함수 (20 밀리초 단위로 실행)
 
 start()
+turtle.listen()
+turtle.done()
