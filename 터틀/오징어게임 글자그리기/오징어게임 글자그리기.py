@@ -10,7 +10,7 @@ t.title("오징어게임 글자 그리기")
 t.bgcolor('#000')
 t.shape('turtle')
 t.speed(6)
-t.hideturtle() #
+t.hideturtle() 
 
 reset(15)
 t.goto(-400, -100)
