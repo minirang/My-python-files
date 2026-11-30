@@ -1,5 +1,4 @@
 import tkinter as tk
-import _tkinter
 
 def change_bg():
     color = color_entry.get()
@@ -8,7 +7,7 @@ def change_bg():
         window.config(bg=color)
         info.config(bg=color)
 
-    except _tkinter.TclError:
+    except tk.TclError:
         info.config(text="그런 색 없어요", fg='red')
         window.config(bg=defaultbg)
         info.config(bg=defaultbg)

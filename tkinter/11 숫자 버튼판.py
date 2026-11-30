@@ -8,7 +8,7 @@ def press(num):
     
 w = tk.Tk()
 w.title('숫자 버튼판')
-w.geometry("220x260")
+w.geometry("160x200")
 
 display = tk.Label(w, text="", font=('맑은 고딕', 16), width=12, height=2, bg='white', anchor='e')
 display.grid(row=0, column=0, columnspan=3, padx=5, pady=10)
